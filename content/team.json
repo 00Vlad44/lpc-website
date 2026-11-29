@@ -1,0 +1,271 @@
+{
+  "note": "Roster as of the 2026-2027 year, from the LPC Members BIO spreadsheet (October 2026). TODO: add LinkedIn URLs; collect bios and headshots for members who have none (bio/photo left empty). Each member has a portfolio (team) used by the filters on the Team page; portfolio descriptions are editable below the groups. Photos live in /public/team/ as <slug>.jpg.",
+  "groups": [
+    {
+      "title": "Presidents",
+      "members": [
+        {
+          "name": "Jessica Misek",
+          "slug": "jessica-misek",
+          "role": "President",
+          "program": "Computer Science & BBA, 4th Year",
+          "linkedin": "",
+          "photo": "jessica-misek.jpg",
+          "bio": "I'm going into my fourth year at Laurier. I'm a big fan of poker, I played semi-pro soccer, and I love reading and am always open to book recommendations.",
+          "portfolio": "Presidents"
+        },
+        {
+          "name": "Magnus Dimov",
+          "slug": "magnus-dimov",
+          "role": "President",
+          "program": "BBA, 3rd Year",
+          "linkedin": "",
+          "photo": "magnus-dimov.jpg",
+          "bio": "",
+          "portfolio": "Presidents"
+        },
+        {
+          "name": "Alexander Jamrozinski",
+          "slug": "alexander-jamrozinski",
+          "role": "Executive Vice President",
+          "program": "BBA, 4th Year",
+          "linkedin": "",
+          "photo": "alexander-jamrozinski.jpg",
+          "bio": "I'm in my fourth year of the BBA program, concentrating in Finance. I've completed multiple work terms in middle market private equity and most recently interned at Deloitte on the corporate finance team. In my free time I enjoy golfing, running, and road trips.",
+          "portfolio": "Presidents"
+        }
+      ]
+    },
+    {
+      "title": "Vice Presidents",
+      "members": [
+        {
+          "name": "Noah Johnson",
+          "slug": "noah-johnson",
+          "role": "Vice President, Corporate",
+          "program": "BBA, 4th Year",
+          "linkedin": "",
+          "photo": "noah-johnson.jpg",
+          "bio": "I'm heading into my fourth year of the BBA program. I co-founded a HealthTech startup in first and second year that raised $1.1M from VCs, and spent time doing research at the UN. After that I was an Investment Analyst at FanClub Sports Capital (alternative pro sports investing), and I'm now completing a term as an Investment Analyst at Framework Venture Partners (Seed to Series A investing). I love sports, with golf, hockey, and pickleball as current favourites, and I have a huge passion for cars, watches, and fashion.",
+          "portfolio": "Corporate"
+        },
+        {
+          "name": "Ryan Jormakka",
+          "slug": "ryan-jormakka",
+          "role": "Vice President, Corporate",
+          "program": "BBA, 4th Year",
+          "linkedin": "",
+          "photo": "",
+          "bio": "",
+          "portfolio": "Corporate"
+        },
+        {
+          "name": "Parker Solem",
+          "slug": "parker-solem",
+          "role": "Vice President, Finance",
+          "program": "BBA, 4th Year",
+          "linkedin": "",
+          "photo": "parker-solem.jpg",
+          "bio": "I'm a BBA student specializing in Finance with a minor in Economics. I've completed internships in investment banking, equity research, private equity, and venture capital, and I'm returning to Jefferies in Summer 2027. I enjoy weightlifting, reading, and watching the Edmonton Oilers.",
+          "portfolio": "Finance"
+        },
+        {
+          "name": "Rachel Yang",
+          "slug": "rachel-yang",
+          "role": "Vice President, Events",
+          "program": "Computer Science & BBA, 4th Year",
+          "linkedin": "",
+          "photo": "",
+          "bio": "",
+          "portfolio": "Events"
+        },
+        {
+          "name": "Erica Reppo",
+          "slug": "erica-reppo",
+          "role": "Vice President, Internal",
+          "program": "Economics & Financial Management, 4th Year",
+          "linkedin": "",
+          "photo": "erica-reppo.jpg",
+          "bio": "I'm going into my fourth year of Economics and Financial Management at Laurier and have gained experience in private equity, asset management, and corporate banking. I enjoy trying new restaurants, painting, and padel.",
+          "portfolio": "Internal"
+        },
+        {
+          "name": "Vlad Comsa",
+          "slug": "vlad-comsa",
+          "role": "Vice President, Marketing",
+          "program": "Mathematics & BBA, 5th Year",
+          "linkedin": "",
+          "photo": "vlad-comsa.jpg",
+          "bio": "I'm in my fifth year of the Mathematics and BBA double degree program, specializing in Finance. I enjoy chess, soccer, and poker.",
+          "portfolio": "Marketing"
+        }
+      ]
+    },
+    {
+      "title": "Investments Team",
+      "members": [
+        {
+          "name": "Max Barrett",
+          "slug": "max-barrett",
+          "role": "Principal, Investments",
+          "program": "BBA, 3rd Year",
+          "linkedin": "",
+          "photo": "",
+          "bio": "",
+          "portfolio": "Investments"
+        },
+        {
+          "name": "James Snedden",
+          "slug": "james-snedden",
+          "role": "Associate, Investments",
+          "program": "BBA, 3rd Year",
+          "linkedin": "",
+          "photo": "james-snedden.jpg",
+          "bio": "I'm in my third year of the BBA program, aiming to concentrate in Finance with a minor in Economics. In the Fall 2026 term I'm working as a Corporate Development & Strategy intern at WELL Health Technologies, and before that I was a Finance Summer Student at Shell. I love baseball and hockey, almost every kind of music, and spending time with friends and family.",
+          "portfolio": "Investments"
+        },
+        {
+          "name": "Samiq Hasan",
+          "slug": "samiq-hasan",
+          "role": "Associate, Investments",
+          "program": "BBA, 4th Year",
+          "linkedin": "",
+          "photo": "samiq-hasan.jpg",
+          "bio": "I'm starting my fourth year of the BBA program in January 2027, specializing in Finance. I got into finance late in second year and have since worked at a search fund and at Langdon Equity Partners (public equities); I'm currently a Private Equity Analyst at Peloton Capital Management. I love movies and can have very deep conversations about a wide range of them, I enjoy hiking (the goal is the Canadian Rockies next year), and I'm a huge football fan (no, not American football). London is blue.",
+          "portfolio": "Investments"
+        },
+        {
+          "name": "Simun Skugor",
+          "slug": "simun-skugor",
+          "role": "Associate, Investments",
+          "program": "Economics & Financial Management, 4th Year",
+          "linkedin": "",
+          "photo": "simun-skugor.jpg",
+          "bio": "I'm currently interning at George Weston on their Strategy & Corporate Development team, and in the winter I'll be starting my fourth year of the Economics and Financial Management program. In my free time I enjoy playing soccer and going to the gym.",
+          "portfolio": "Investments"
+        }
+      ]
+    },
+    {
+      "title": "Directors",
+      "members": [
+        {
+          "name": "Alex Chowhan",
+          "slug": "alex-chowhan",
+          "role": "Director, Corporate",
+          "program": "BBA, 3rd Year",
+          "linkedin": "",
+          "photo": "alex-chowhan.jpg",
+          "bio": "I'm a third-year BBA student concentrating in Finance, with experience across insurance and financial services. I grew up playing competitive hockey and golf, and outside of work I follow the NFL, NHL, and F1 closely and love to travel.",
+          "portfolio": "Corporate"
+        },
+        {
+          "name": "Sophia Jurewicz",
+          "slug": "sophia-jurewicz",
+          "role": "Director, Corporate",
+          "program": "BBA, 3rd Year",
+          "linkedin": "",
+          "photo": "sophia-jurewicz.jpg",
+          "bio": "I'm a third-year BBA student concentrating in Finance with a minor in Economics. I've always loved business and knew finance was my passion, and at the end of first year I started working at RBC as an advisor. I love watching movies, and this past summer I did my first solo trip.",
+          "portfolio": "Corporate"
+        },
+        {
+          "name": "Ayaan Nawaz",
+          "slug": "ayaan-nawaz",
+          "role": "Director, Events",
+          "program": "BBA, 2nd Year",
+          "linkedin": "",
+          "photo": "ayaan-nawaz.jpg",
+          "bio": "I'm in my second year of the BBA program at Laurier, concentrating in Finance, with experience across private equity, corporate development, and wealth management. Outside of school I enjoy soccer, tennis, and golf, skiing in the winter, and trying new food spots. I've also been getting more into reading lately, especially books on investing and psychology, and I'm always open to recommendations.",
+          "portfolio": "Events"
+        },
+        {
+          "name": "Jamison Chieu",
+          "slug": "jamison-chieu",
+          "role": "Director, Events",
+          "program": "BBA, 2nd Year",
+          "linkedin": "",
+          "photo": "jamison-chieu.jpg",
+          "bio": "I'm in my second year of the BBA program. I love staying active and playing sports like soccer, basketball, and volleyball, and I box in my free time. I'm also a big Detroit Lions fan.",
+          "portfolio": "Events"
+        },
+        {
+          "name": "Demir Mucevic",
+          "slug": "demir-mucevic",
+          "role": "Director, Finance",
+          "program": "BBA, 3rd Year",
+          "linkedin": "",
+          "photo": "demir-mucevic.jpg",
+          "bio": "",
+          "portfolio": "Finance"
+        },
+        {
+          "name": "May Liang",
+          "slug": "may-liang",
+          "role": "Director, Internal",
+          "program": "Computer Science & BBA, 4th Year",
+          "linkedin": "",
+          "photo": "may-liang.jpg",
+          "bio": "I'm in my fourth year of Laurier's BBA and Computer Science double degree co-op program. My most recent co-op was in alternative investment sales.",
+          "portfolio": "Internal"
+        },
+        {
+          "name": "John Engel",
+          "slug": "john-engel",
+          "role": "Director, Marketing",
+          "program": "BBA, 2nd Year",
+          "linkedin": "",
+          "photo": "john-engel.jpg",
+          "bio": "I'm going into my second year of the BBA program; my brother inspired me to come to Laurier too. I'm from the Niagara region and grew up playing football and basketball before getting into skiing: I was a linebacker in football, a power forward in basketball, and a nuisance on the slopes. I also love listening to and playing music, and I'm the bassist and singer in a band with a bunch of friends back home.",
+          "portfolio": "Marketing"
+        },
+        {
+          "name": "Ryan Fancy",
+          "slug": "ryan-fancy",
+          "role": "Director, Marketing",
+          "program": "BBA, 3rd Year",
+          "linkedin": "",
+          "photo": "ryan-fancy.jpg",
+          "bio": "I'm currently on a work term and return for my 3B school term in January 2027, concentrating in Finance. I became interested in finance in second year and am currently working as a finance analyst at Beacon Holdings, a vertical market SaaS holding company. I'm originally from Burlington, Ontario, and have always been into sports, especially football, hockey, and basketball. I also enjoy cooking and travelling.",
+          "portfolio": "Marketing"
+        }
+      ]
+    }
+  ],
+  "alumni": {
+    "show": false,
+    "showNote": "TODO: set show to true and list past leadership when ready",
+    "title": "Alumni Leadership",
+    "members": []
+  },
+  "portfolios": [
+    {
+      "name": "Presidents",
+      "description": "Set the direction of the organization and lead the executive team."
+    },
+    {
+      "name": "Corporate",
+      "description": "Build and manage LPC's relationships with firms, speakers, and sponsors."
+    },
+    {
+      "name": "Events",
+      "description": "Plan and run the Speaker Series, panels, competitions, and socials."
+    },
+    {
+      "name": "Finance",
+      "description": "Manage the budget, sponsorship funds, and the organization's finances."
+    },
+    {
+      "name": "Internal",
+      "description": "Run membership, recruiting, and the operations that keep LPC moving."
+    },
+    {
+      "name": "Investments",
+      "description": "Lead the Analyst Program curriculum, case studies, and the Venture Trek."
+    },
+    {
+      "name": "Marketing",
+      "description": "Own LPC's brand, social channels, and this website."
+    }
+  ]
+}

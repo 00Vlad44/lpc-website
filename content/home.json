@@ -1,0 +1,45 @@
+{
+  "hero": {
+    "eyebrow": "Laurier Private Capital",
+    "headline": "Waterloo’s premier destination for private capital.",
+    "subline": "We train the next generation of venture capital and private equity investors through hands-on programs, industry mentorship, and direct access to real investment teams."
+  },
+  "stats": {
+    "note": "Keep these to facts the exec team can stand behind. Founded year is from LPC's LinkedIn profile; partner count must match partners.json; exec count must match team.json.",
+    "items": [
+      {
+        "value": "2020",
+        "label": "Founded at Laurier"
+      },
+      {
+        "value": "20",
+        "label": "Partner firms hosted or visited"
+      },
+      {
+        "value": "1,650+",
+        "label": "Instagram community"
+      },
+      {
+        "value": "21",
+        "label": "Student executives"
+      }
+    ]
+  },
+  "pillars": [
+    {
+      "title": "Analyst Program",
+      "description": "A competitive, term-long training program. Weekly modules and case studies, bi-weekly workshops with industry experts, and a term-end Venture Trek to present research directly to investment teams in Toronto.",
+      "href": "/analyst-program"
+    },
+    {
+      "title": "Speaker Series",
+      "description": "Fireside panels, lectures, and workshops with investors from Canada’s leading venture capital and private equity firms, open to the whole community.",
+      "href": "/join"
+    },
+    {
+      "title": "Community",
+      "description": "An engaged general member base across Laurier. Event announcements, job postings, and a network of students and alumni working in private capital.",
+      "href": "/join"
+    }
+  ]
+}

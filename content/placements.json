@@ -1,0 +1,170 @@
+{
+  "note": "Firms where LPC members have landed roles, co-ops, or full-time positions after graduating. Includes every firm on the partner wall plus firms from exec bios; confirm additions with the exec team. Logos live in /public/placements/ and render white on the dark wall automatically; set wall: true for a logo already prepared for dark backgrounds, and scale to nudge its size.",
+  "intro": "LPC members and alumni have landed co-ops and full-time roles across venture capital, private equity, and investment banking.",
+  "groups": [
+    {
+      "title": "Venture Capital",
+      "firms": [
+        {
+          "name": "Framework Venture Partners",
+          "logo": "framework-venture-partners.png",
+          "scale": 0.9
+        },
+        {
+          "name": "OMERS Ventures",
+          "logo": "omers-ventures.svg",
+          "scale": 0.95
+        },
+        {
+          "name": "Inovia Capital",
+          "logo": "inovia-capital.svg",
+          "scale": 0.8
+        },
+        {
+          "name": "DN Capital",
+          "logo": "dn-capital.svg",
+          "scale": 0.95
+        },
+        {
+          "name": "Graphite Ventures",
+          "logo": "graphite-ventures.svg",
+          "scale": 1.05
+        },
+        {
+          "name": "BoxOne Ventures",
+          "logo": "boxone-ventures.svg",
+          "scale": 0.82
+        },
+        {
+          "name": "StandUp Ventures",
+          "logo": "standup-ventures.svg"
+        },
+        {
+          "name": "Panache Ventures",
+          "logo": "panache-ventures.png",
+          "scale": 1.5
+        },
+        {
+          "name": "Antler",
+          "logo": "antler.svg",
+          "scale": 0.9
+        },
+        {
+          "name": "Front Row Ventures",
+          "logo": "front-row-ventures.png",
+          "scale": 1.05
+        },
+        {
+          "name": "RBCx",
+          "logo": "rbcx.svg",
+          "scale": 0.9
+        },
+        {
+          "name": "FanClub Sports Capital",
+          "logo": "fanclub-sports-capital.png",
+          "scale": 1.6
+        }
+      ]
+    },
+    {
+      "title": "Private Equity",
+      "firms": [
+        {
+          "name": "Novacap",
+          "logo": "novacap.png"
+        },
+        {
+          "name": "ONEX",
+          "logo": "onex.svg",
+          "scale": 0.62
+        },
+        {
+          "name": "Peloton Capital Management",
+          "logo": "peloton-capital-management.png",
+          "scale": 1
+        },
+        {
+          "name": "HOOPP",
+          "logo": "hoopp.svg",
+          "scale": 1.7
+        },
+        {
+          "name": "Valsoft",
+          "logo": "valsoft.svg",
+          "scale": 0.88
+        },
+        {
+          "name": "Beacon Holdings",
+          "logo": "beacon-holdings.svg",
+          "scale": 0.75
+        },
+        {
+          "name": "Langdon Equity Partners",
+          "logo": "langdon-equity-partners.svg",
+          "scale": 1
+        }
+      ]
+    },
+    {
+      "title": "Investment Banking and Advisory",
+      "firms": [
+        {
+          "name": "Moelis & Company",
+          "logo": "moelis.svg",
+          "scale": 0.95
+        },
+        {
+          "name": "Jefferies",
+          "logo": "jefferies.svg",
+          "scale": 0.85
+        },
+        {
+          "name": "Barclays",
+          "logo": "barclays.svg",
+          "scale": 1.05
+        },
+        {
+          "name": "RBC Capital Markets",
+          "logo": "rbc-capital-markets-wall.svg",
+          "scale": 1.35,
+          "wall": true
+        },
+        {
+          "name": "TD Securities",
+          "logo": "td-securities-wall.svg",
+          "wall": true
+        },
+        {
+          "name": "National Bank Capital Markets",
+          "logo": "national-bank.svg",
+          "scale": 0.9
+        },
+        {
+          "name": "CIBC Innovation Banking",
+          "logo": "cibc-innovation-banking.svg",
+          "scale": 1.15
+        },
+        {
+          "name": "Imperial Capital",
+          "logo": "imperial-capital.svg",
+          "scale": 0.9
+        },
+        {
+          "name": "Deloitte Corporate Finance",
+          "logo": "deloitte.svg",
+          "scale": 0.85
+        },
+        {
+          "name": "George Weston",
+          "logo": "george-weston.svg",
+          "scale": 1
+        },
+        {
+          "name": "WELL Health Technologies",
+          "logo": "well-health-technologies.png",
+          "scale": 0.8
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "note": "Each firm carries a 'verified' note citing the public evidence of LPC working with them (checked October 24, 2026). Logos were taken from each firm's own website; confirm logo-use approval with any firm before launch and set logo to \"\" to fall back to the text name. Logos live in /public/partners/. A firm may also set wallLogo: a version prepared for the dark partner wall (white artwork on transparent); without it the regular logo is rendered white automatically. Optional scale (default 1) nudges a logo's displayed size so all logos look visually similar, e.g. 0.6 for a wide wordmark, 1.5 for a small mark.",
+  "invitation": "Our partners speak at events, host Venture Trek visits, judge competitions, and recruit from our analyst pool.",
+  "firms": [
+    {
+      "name": "Framework Venture Partners",
+      "logo": "framework-venture-partners.png",
+      "url": "https://framework.vc",
+      "verified": "Venture Trek host (LinkedIn, Facebook); Framework Speaker Series Sept 2026; Peter Misek spoke at an LPC event",
+      "scale": 0.9
+    },
+    {
+      "name": "Novacap",
+      "logo": "novacap.png",
+      "url": "https://www.novacap.ca",
+      "verified": "Venture Trek presentation host (Laurier Venture Capital Facebook post, late 2024)"
+    },
+    {
+      "name": "OMERS Ventures",
+      "logo": "omers-ventures.svg",
+      "url": "https://omersventures.com",
+      "verified": "Damien Steel (then OMERS Ventures) spoke at an LPC event (LinkedIn); listed on LPC's LinkedIn About",
+      "scale": 0.95
+    },
+    {
+      "name": "Inovia Capital",
+      "logo": "inovia-capital.svg",
+      "url": "https://www.inovia.vc",
+      "verified": "Term-end Fireside Panel speaker (LinkedIn)",
+      "scale": 0.8
+    },
+    {
+      "name": "DN Capital",
+      "logo": "dn-capital.svg",
+      "url": "https://www.dncapital.com",
+      "verified": "Per exec team. TODO: confirm the event or visit",
+      "scale": 0.95
+    },
+    {
+      "name": "RBCx",
+      "logo": "rbcx.svg",
+      "url": "https://www.rbcx.com",
+      "verified": "Term-end Fireside Panel speaker (LinkedIn)",
+      "scale": 0.9
+    },
+    {
+      "name": "Graphite Ventures",
+      "logo": "graphite-ventures.svg",
+      "url": "https://www.graphitevc.com",
+      "verified": "Term-end Fireside Panel speaker (LinkedIn)",
+      "scale": 1.05
+    },
+    {
+      "name": "BoxOne Ventures",
+      "logo": "boxone-ventures.svg",
+      "url": "https://boxone.xyz",
+      "verified": "Term-end Fireside Panel speaker (LinkedIn)",
+      "scale": 0.82
+    },
+    {
+      "name": "StandUp Ventures",
+      "logo": "standup-ventures.svg",
+      "url": "https://standupvc.com",
+      "verified": "Lucas Perlman SaaS metrics workshop; Michelle McBane keynote (LinkedIn)"
+    },
+    {
+      "name": "Panache Ventures",
+      "logo": "panache-ventures.png",
+      "url": "https://panache.vc",
+      "verified": "Panache investor served as LPC event panelist (LinkedIn repost); listed on LPC's LinkedIn About",
+      "scale": 1.5
+    },
+    {
+      "name": "Antler",
+      "logo": "antler.svg",
+      "url": "https://www.antler.co",
+      "verified": "Speaker Series, March 24, 2026 (Alex Wright) per LPC LinkedIn",
+      "scale": 0.9
+    },
+    {
+      "name": "Valsoft",
+      "logo": "valsoft.svg",
+      "url": "https://www.valsoftcorp.com",
+      "verified": "Speaker Series, April 7, 2026 per LPC LinkedIn",
+      "scale": 0.88
+    },
+    {
+      "name": "TD Securities",
+      "logo": "td-securities.svg",
+      "url": "https://www.tdsecurities.com",
+      "verified": "Speaker Series, March 10, 2026 per LPC LinkedIn",
+      "wallLogo": "td-securities-wall.svg"
+    },
+    {
+      "name": "CIBC Innovation Banking",
+      "logo": "cibc-innovation-banking.svg",
+      "url": "https://www.innovationbanking.cibc.com",
+      "verified": "TODO: listed on LPC's LinkedIn About only; no dated event found. Confirm with past execs.",
+      "scale": 1.15
+    },
+    {
+      "name": "ONEX",
+      "logo": "onex.svg",
+      "url": "https://www.onex.com",
+      "verified": "TODO: listed on LPC's LinkedIn About only; no dated event found. Confirm with past execs.",
+      "scale": 0.62
+    },
+    {
+      "name": "Front Row Ventures",
+      "logo": "front-row-ventures.png",
+      "url": "https://frontrow.ventures",
+      "verified": "TODO: listed on LPC's LinkedIn About and the old LVC site only; no dated event found. Confirm with past execs.",
+      "scale": 1.05
+    },
+    {
+      "name": "HOOPP",
+      "logo": "hoopp.svg",
+      "url": "https://hoopp.com",
+      "verified": "Speaker Series: Private Equity at a Pension Plan, and a HOOPP co-op session (Winter 2026) per LPC sign-up sheets in Drive",
+      "scale": 1.7
+    },
+    {
+      "name": "Moelis & Company",
+      "logo": "moelis.svg",
+      "url": "https://www.moelis.com",
+      "verified": "Speaker Series (investment banking), per exec team. TODO: confirm date",
+      "scale": 0.95
+    },
+    {
+      "name": "Barclays",
+      "logo": "barclays.svg",
+      "url": "https://home.barclays",
+      "verified": "Speaker Series (investment banking), per exec team. TODO: confirm date",
+      "scale": 1.05
+    },
+    {
+      "name": "Imperial Capital",
+      "logo": "imperial-capital.svg",
+      "url": "https://www.imperialcapital.com",
+      "verified": "Speaker Series, per exec team. TODO: confirm date",
+      "scale": 0.9
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "org": {
+    "name": "Laurier Private Capital",
+    "shortName": "LPC",
+    "tagline": "We empower growth.",
+    "positioning": "Waterloo’s premier destination for Private Capital.",
+    "mission": "Cultivating and educating a community of students passionate about venture capital and private equity.",
+    "location": "Wilfrid Laurier University, Waterloo, Ontario",
+    "email": "lpc@lazsoc.ca"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/laurierprivatecapital/",
+    "linkedin": "https://ca.linkedin.com/company/laurier-private-capital"
+  },
+  "forms": {
+    "generalMember": "https://docs.google.com/forms/d/e/1FAIpQLSfIUKEC0ZI1z3Dtspy52nFJ15c8Z4XO_60pUW3ZRn5pgQIfzQ/viewform",
+    "analystApplication": "https://www.instagram.com/laurierprivatecapital/",
+    "analystApplicationNote": "TODO: replace with the current term's analyst application form URL. Until then Apply buttons go to Instagram, where applications are announced.",
+    "directorHiring": "https://docs.google.com/forms/d/e/1FAIpQLSfEU_kbrU4BRK-kPFfaFJoiFlPzbgJxQNwzCoqzlbGi4_z-oQ/viewform",
+    "contactEndpoint": "https://formsubmit.co/lpc@lazsoc.ca",
+    "contactEndpointNote": "The contact form posts to FormSubmit, which emails each submission to the address in the URL. No account needed. The very first submission triggers a one-time activation email to lpc@lazsoc.ca; click the link in it once and the form is live."
+  },
+  "hiring": {
+    "analystApplicationsOpen": false,
+    "analystApplicationsNote": "TODO: set to true when the next intake opens; set to false once the cohort is selected",
+    "execHiringOpen": false,
+    "execHiringNote": "TODO: set to true when Director and VP hiring opens"
+  },
+  "analystProgram": {
+    "currentTerm": "Fall 2026",
+    "nextIntake": "Winter 2027",
+    "nextIntakeNote": "TODO: confirm the next intake term each time applications close",
+    "applicationsOpenDate": "TODO: fill in when the next intake opens, e.g. January 12, 2027",
+    "applicationsCloseDate": "TODO: fill in when the next intake opens, e.g. January 23, 2027"
+  }
+}
