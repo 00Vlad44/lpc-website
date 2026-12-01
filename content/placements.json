@@ -79,6 +79,21 @@
           "scale": 0.62
         },
         {
+          "name": "Brookfield",
+          "logo": "brookfield.svg",
+          "scale": 0.85
+        },
+        {
+          "name": "Altas Partners",
+          "logo": "altas-partners.png",
+          "scale": 0.8
+        },
+        {
+          "name": "Imperial Capital",
+          "logo": "imperial-capital.svg",
+          "scale": 0.9
+        },
+        {
           "name": "Peloton Capital Management",
           "logo": "peloton-capital-management.png",
           "scale": 1
@@ -89,9 +104,20 @@
           "scale": 1.7
         },
         {
+          "name": "Constellation Software",
+          "logo": "constellation-software-wall.png",
+          "scale": 1.25,
+          "wall": true
+        },
+        {
           "name": "Valsoft",
           "logo": "valsoft.svg",
           "scale": 0.88
+        },
+        {
+          "name": "Turtle Creek Asset Management",
+          "logo": "turtle-creek.svg",
+          "scale": 1.15
         },
         {
           "name": "Beacon Holdings",
@@ -135,6 +161,10 @@
           "wall": true
         },
         {
+          "name": "Scotiabank",
+          "logo": "scotiabank.svg"
+        },
+        {
           "name": "National Bank Capital Markets",
           "logo": "national-bank.svg",
           "scale": 0.9
@@ -145,8 +175,27 @@
           "scale": 1.15
         },
         {
-          "name": "Imperial Capital",
-          "logo": "imperial-capital.svg",
+          "name": "Raymond James",
+          "logo": "raymond-james.svg"
+        },
+        {
+          "name": "Stifel",
+          "logo": "stifel.svg",
+          "scale": 0.95
+        },
+        {
+          "name": "Greenhill",
+          "logo": "greenhill.png",
+          "scale": 0.85
+        },
+        {
+          "name": "Agentis Capital",
+          "logo": "agentis-capital.png",
+          "scale": 1.1
+        },
+        {
+          "name": "BCG",
+          "logo": "bcg.svg",
           "scale": 0.9
         },
         {
